@@ -1,0 +1,17 @@
+# GitHub Pages Configuration
+# Jekyll'i devre dışı bırak
+plugins: []
+exclude: []
+
+# Site ayarları
+title: "EngelSiz Afet"
+description: "Herkes için güvenli bir yarın - Engelli bireyler için afet yönetimi"
+
+# Build ayarları
+markdown: kramdown
+highlighter: rouge
+encoding: utf-8
+
+# GitHub Pages için
+baseurl: ""
+url: ""
